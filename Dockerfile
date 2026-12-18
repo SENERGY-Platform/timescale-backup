@@ -1,4 +1,4 @@
-FROM postgres:17.10-alpine3.24
+FROM postgres:18.6-alpine3.24
 LABEL org.opencontainers.image.source=https://github.com/SENERGY-Platform/timescale-backup
 # date -d "N days ago" in backup.sh needs GNU date
 RUN apk add --no-cache bash coreutils
